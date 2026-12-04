@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\saraa\\Documents\\PJ5\\PracticaGit_SarayCeleste\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5CC7D01E-A035-482F-93FD-ACD0877C7579}|PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste.csproj|c:\\users\\saraa\\documents\\pj5\\practicagit_sarayceleste\\practicagit_sarayceleste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CC7D01E-A035-482F-93FD-ACD0877C7579}|PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste.csproj|solutionrelative:practicagit_sarayceleste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5CC7D01E-A035-482F-93FD-ACD0877C7579}|PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste.csproj|c:\\users\\saraa\\documents\\pj5\\practicagit_sarayceleste\\practicagit_sarayceleste\\bondia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5CC7D01E-A035-482F-93FD-ACD0877C7579}|PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste.csproj|solutionrelative:practicagit_sarayceleste\\bondia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5CC7D01E-A035-482F-93FD-ACD0877C7579}|PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste.csproj|c:\\users\\saraa\\documents\\pj5\\practicagit_sarayceleste\\practicagit_sarayceleste\\bonanit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5CC7D01E-A035-482F-93FD-ACD0877C7579}|PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste.csproj|solutionrelative:practicagit_sarayceleste\\bonanit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CC7D01E-A035-482F-93FD-ACD0877C7579}|PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste.csproj|c:\\users\\saraa\\documents\\pj5\\practicagit_sarayceleste\\practicagit_sarayceleste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CC7D01E-A035-482F-93FD-ACD0877C7579}|PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste.csproj|solutionrelative:practicagit_sarayceleste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,11 +22,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "BonDia.cs",
               "DocumentMoniker": "C:\\Users\\saraa\\Documents\\PJ5\\PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste\\BonDia.cs",
               "RelativeDocumentMoniker": "PracticaGit_SarayCeleste\\BonDia.cs",
@@ -39,7 +39,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\saraa\\Documents\\PJ5\\PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste\\Program.cs",
               "RelativeDocumentMoniker": "PracticaGit_SarayCeleste\\Program.cs",
@@ -52,13 +52,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "BonaNit.cs",
               "DocumentMoniker": "C:\\Users\\saraa\\Documents\\PJ5\\PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste\\BonaNit.cs",
               "RelativeDocumentMoniker": "PracticaGit_SarayCeleste\\BonaNit.cs",
-              "ToolTip": "C:\\Users\\saraa\\Documents\\PJ5\\PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste\\BonaNit.cs",
-              "RelativeToolTip": "PracticaGit_SarayCeleste\\BonaNit.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\saraa\\Documents\\PJ5\\PracticaGit_SarayCeleste\\PracticaGit_SarayCeleste\\BonaNit.cs*",
+              "RelativeToolTip": "PracticaGit_SarayCeleste\\BonaNit.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T18:22:41.636Z",
               "EditorCaption": ""
